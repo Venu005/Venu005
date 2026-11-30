@@ -1,6 +1,6 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="assets/header.svg" alt="Venusai Yalamanchili, Full-Stack & Agentic AI Developer" width="100%" />
+  <img src="assets/header-v2.svg" alt="Venusai Yalamanchili, Full-Stack & Agentic AI Developer" width="100%" />
 </p>
 
 <p align="center">
