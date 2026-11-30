@@ -1,6 +1,6 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,50:A855F7,100:EC4899&height=200&section=header&text=Hey%2C%20I'm%20Venusai%20%F0%9F%91%8B&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20%26%20Agentic%20AI%20Developer%20%C2%B7%20India&descAlignY=58&descSize=18&animation=fadeIn" alt="Header banner" width="100%" />
+  <img src="assets/header.svg" alt="Venusai Yalamanchili, Full-Stack & Agentic AI Developer" width="100%" />
 </p>
 
 <p align="center">
@@ -205,28 +205,18 @@ const venusai = {
   <img src="https://streak-stats.demolab.com?user=Venu005&theme=tokyonight&hide_border=true&background=0d1117&ring=a855f7&fire=ec4899&currStreakLabel=a855f7&sideLabels=c9d1d9&dates=8b949e" alt="GitHub streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Venu005&bg_color=0d1117&color=c9d1d9&line=a855f7&point=ec4899&area=true&area_color=7f5af0&hide_border=true&radius=12" width="100%" alt="Contribution activity graph" />
-</p>
+<!-- ===================== 3D CONTRIBUTIONS ===================== -->
+## 🏙️ My Contribution Skyline
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Venu005&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="GitHub trophies" />
-</p>
-
-<!-- ===================== SNAKE ===================== -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Venu005/Venu005/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Venu005/Venu005/output/github-snake.svg" />
-    <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/Venu005/Venu005/output/github-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-green-animate.svg" />
+    <img src="profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%" />
   </picture>
 </p>
 
 <!-- ===================== FOOTER ===================== -->
 <p align="center">
-  <i>"First, solve the problem. Then, write the code."</i>: John Johnson
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EC4899,50:A855F7,100:7F5AF0&height=120&section=footer" alt="Footer banner" width="100%" />
+  <i>"First, solve the problem. Then, write the code."</i><br/><sub>~ John Johnson</sub>
 </p>

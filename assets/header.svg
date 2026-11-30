@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Venusai Yalamanchili, Full-Stack and Agentic AI Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#161026"/>
+    </linearGradient>
+    <linearGradient id="text" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#7F5AF0">
+        <animate attributeName="stop-color" values="#7F5AF0;#EC4899;#A855F7;#7F5AF0" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="0.5" stop-color="#A855F7">
+        <animate attributeName="stop-color" values="#A855F7;#7F5AF0;#EC4899;#A855F7" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#EC4899">
+        <animate attributeName="stop-color" values="#EC4899;#A855F7;#7F5AF0;#EC4899" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7F5AF0" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#7F5AF0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#EC4899" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#EC4899" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <clipPath id="card"><rect width="1200" height="280" rx="24"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="280" fill="url(#bg)"/>
+    <rect width="1200" height="280" fill="url(#grid)"/>
+
+    <circle cx="180" cy="40" r="220" fill="url(#glowA)">
+      <animate attributeName="cx" values="180;260;180" dur="10s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1040" cy="250" r="240" fill="url(#glowB)">
+      <animate attributeName="cx" values="1040;960;1040" dur="12s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- terminal dots -->
+    <circle cx="44" cy="40" r="7" fill="#ff5f57"/>
+    <circle cx="68" cy="40" r="7" fill="#febc2e"/>
+    <circle cx="92" cy="40" r="7" fill="#28c840"/>
+    <text x="120" y="45" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="15" fill="#8b949e">~/venu005 — zsh</text>
+
+    <text x="600" y="128" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="800" fill="url(#text)">Venusai Yalamanchili</text>
+
+    <text x="600" y="178" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="500" fill="#c9d1d9">Full-Stack &amp; Agentic AI Developer  ·  India</text>
+
+    <text x="600" y="228" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="17" fill="#8b949e"><tspan fill="#EC4899">$</tspan> building web apps, AI agents &amp; MCP servers<tspan fill="#A855F7">▍<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan></text>
+  </g>
+</svg>
