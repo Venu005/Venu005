@@ -196,7 +196,7 @@ const venusai = {
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Venu005&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=f0a030&icon_color=f78166&text_color=c9d1d9&rank_icon=github&count_private=true&include_all_commits=true" height="170" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Venu005&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=f0a030&icon_color=f78166&text_color=c9d1d9&rank_icon=github&cache_seconds=21600" height="170" alt="GitHub stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Venu005&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=f0a030&text_color=c9d1d9&langs_count=8" height="170" alt="Top languages" />
 </p>
 
