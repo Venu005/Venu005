@@ -1,0 +1,21 @@
+{
+  "type": "normal",
+  "fileName": "profile-amber.svg",
+  "backgroundColor": "#ffffff",
+  "foregroundColor": "#1f2328",
+  "strongColor": "#d97706",
+  "weakColor": "#6e7781",
+  "radarColor": "#f0a030",
+  "growingAnimation": true,
+  "contribColors": ["#eaeef2", "#fde7b0", "#f5c35b", "#f0a030", "#e8590c"],
+  "darkMode": {
+    "type": "normal",
+    "backgroundColor": "#0d1117",
+    "foregroundColor": "#e6edf3",
+    "strongColor": "#f0a030",
+    "weakColor": "#8b949e",
+    "radarColor": "#f0a030",
+    "growingAnimation": true,
+    "contribColors": ["#1c2128", "#5c3d0e", "#a86b12", "#f0a030", "#f78166"]
+  }
+}

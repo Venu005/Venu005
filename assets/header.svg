@@ -2,26 +2,26 @@
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0d1117"/>
-      <stop offset="1" stop-color="#161026"/>
+      <stop offset="1" stop-color="#161b22"/>
     </linearGradient>
     <linearGradient id="text" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
-      <stop offset="0" stop-color="#7F5AF0">
-        <animate attributeName="stop-color" values="#7F5AF0;#EC4899;#A855F7;#7F5AF0" dur="6s" repeatCount="indefinite"/>
+      <stop offset="0" stop-color="#f0a030">
+        <animate attributeName="stop-color" values="#f0a030;#f78166;#f5c35b;#f0a030" dur="6s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="0.5" stop-color="#A855F7">
-        <animate attributeName="stop-color" values="#A855F7;#7F5AF0;#EC4899;#A855F7" dur="6s" repeatCount="indefinite"/>
+      <stop offset="0.5" stop-color="#f5c35b">
+        <animate attributeName="stop-color" values="#f5c35b;#f0a030;#f78166;#f5c35b" dur="6s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="1" stop-color="#EC4899">
-        <animate attributeName="stop-color" values="#EC4899;#A855F7;#7F5AF0;#EC4899" dur="6s" repeatCount="indefinite"/>
+      <stop offset="1" stop-color="#f78166">
+        <animate attributeName="stop-color" values="#f78166;#f5c35b;#f0a030;#f78166" dur="6s" repeatCount="indefinite"/>
       </stop>
     </linearGradient>
     <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#7F5AF0" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#7F5AF0" stop-opacity="0"/>
+      <stop offset="0" stop-color="#f0a030" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#f0a030" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#EC4899" stop-opacity="0.45"/>
-      <stop offset="1" stop-color="#EC4899" stop-opacity="0"/>
+      <stop offset="0" stop-color="#f78166" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#f78166" stop-opacity="0"/>
     </radialGradient>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
@@ -50,6 +50,6 @@
 
     <text x="600" y="178" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="500" fill="#c9d1d9">Full-Stack &amp; Agentic AI Developer  ·  India</text>
 
-    <text x="600" y="228" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="17" fill="#8b949e"><tspan fill="#EC4899">$</tspan> building web apps, AI agents &amp; MCP servers<tspan fill="#A855F7">▍<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan></text>
+    <text x="600" y="228" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="17" fill="#8b949e"><tspan fill="#f78166">$</tspan> building web apps, AI agents &amp; MCP servers<tspan fill="#f0a030">▍<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan></text>
   </g>
 </svg>

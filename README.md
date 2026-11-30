@@ -4,13 +4,13 @@
 </p>
 
 <p align="center">
-  <a href="https://www.venusai.space/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=620&lines=Building+full-stack+web+apps+%E2%9A%A1;Shipping+AI+agents+%26+MCP+servers+%F0%9F%A4%96;Learning+System+Design+%F0%9F%A7%A0;Swift%2C+Kotlin+%26+native+side+quests+%F0%9F%93%B1" alt="Typing SVG" />
+  <a href="https://venuy.vercel.app/">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=f0a030&center=true&vCenter=true&width=620&lines=Building+full-stack+web+apps+%E2%9A%A1;Shipping+AI+agents+%26+MCP+servers+%F0%9F%A4%96;Learning+System+Design+%F0%9F%A7%A0;Swift%2C+Kotlin+%26+native+side+quests+%F0%9F%93%B1" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://www.venusai.space/"><img src="https://img.shields.io/badge/Portfolio-venusai.space-7F5AF0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://venuy.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-venuy.vercel.app-f78166?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="http://www.linkedin.com/in/venusai-yalamanchili/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:venusaiyalamanchili@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://leetcode.com/u/QTu0ynsPME/"><img src="https://img.shields.io/badge/LeetCode-Solve-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
@@ -18,9 +18,9 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Venu005&label=Profile%20views&color=a855f7&style=flat-square" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/Venu005?label=Followers&style=flat-square&color=ec4899&logo=github" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/Venu005?label=Stars&style=flat-square&color=7f5af0&logo=github&affiliations=OWNER" alt="Stars" />
+  <img src="https://komarev.com/ghpvc/?username=Venu005&label=Profile%20views&color=f0a030&style=flat-square" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/Venu005?label=Followers&style=flat-square&color=f78166&logo=github" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/Venu005?label=Stars&style=flat-square&color=f78166&logo=github&affiliations=OWNER" alt="Stars" />
 </p>
 
 <!-- ===================== ABOUT ===================== -->
@@ -92,7 +92,7 @@ const venusai = {
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
   <img src="https://img.shields.io/badge/MCP-Model_Context_Protocol-000000?style=flat-square&logo=anthropic&logoColor=white" />
-  <img src="https://img.shields.io/badge/AI_Agents-A855F7?style=flat-square&logo=robotframework&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI_Agents-f0a030?style=flat-square&logo=robotframework&logoColor=white" />
 </p>
 
 **DevOps & Tools**
@@ -117,7 +117,7 @@ const venusai = {
       <p>
         <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" />
         <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
-        <img src="https://img.shields.io/github/stars/Venu005/unison?style=flat-square&color=a855f7" />
+        <img src="https://img.shields.io/github/stars/Venu005/unison?style=flat-square&color=f0a030" />
       </p>
       <a href="https://venu005.github.io/unison/">🌐 Website</a> · <a href="https://github.com/Venu005/unison">💻 Code</a>
     </td>
@@ -189,7 +189,7 @@ const venusai = {
 | [3dweb](https://github.com/Venu005/3dweb) | 3D website with Prismic and Three.js · [live](https://3dweb-blue.vercel.app) |
 | [devmetric](https://github.com/Venu005/devmetric) | Developer metrics dashboard · [live](https://devmetric-sepia.vercel.app) |
 | [nest-microservices](https://github.com/Venu005/nest-microservices) | Microservices with NestJS |
-| [venu_portfolio](https://github.com/Venu005/venu_portfolio) | My portfolio · [venusai.space](https://www.venusai.space/) |
+| [venu_portfolio](https://github.com/Venu005/venu_portfolio) | My portfolio · [venuy.vercel.app](https://venuy.vercel.app/) |
 
 </details>
 
@@ -197,19 +197,19 @@ const venusai = {
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Venu005&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a855f7&icon_color=ec4899&text_color=c9d1d9&rank_icon=github&count_private=true&include_all_commits=true" height="170" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Venu005&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a855f7&text_color=c9d1d9&langs_count=8" height="170" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Venu005&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=f0a030&icon_color=f78166&text_color=c9d1d9&rank_icon=github&count_private=true&include_all_commits=true" height="170" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Venu005&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=f0a030&text_color=c9d1d9&langs_count=8" height="170" alt="Top languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Venu005&theme=tokyonight&hide_border=true&background=0d1117&ring=a855f7&fire=ec4899&currStreakLabel=a855f7&sideLabels=c9d1d9&dates=8b949e" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=Venu005&theme=dark&hide_border=true&background=0d1117&ring=f0a030&fire=f78166&currStreakLabel=f0a030&sideLabels=c9d1d9&dates=8b949e" alt="GitHub streak" />
 </p>
 
 <!-- ===================== 3D CONTRIBUTIONS ===================== -->
 ## 🏙️ My Contribution Skyline
 
 <p align="center">
-  <img src="profile-3d-contrib/profile-purple.svg" alt="3D contribution skyline" width="100%" />
+  <img src="profile-3d-contrib/profile-amber.svg" alt="3D contribution skyline" width="100%" />
 </p>
 
 <!-- ===================== FOOTER ===================== -->
